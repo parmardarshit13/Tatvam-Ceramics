@@ -1,0 +1,156 @@
+[{
+  "_id": {
+    "$oid": "671098c751409b6605a50ec8"
+  },
+  "tname": "Marble Tile",
+  "timage": "https://th.bing.com/th/id/OIP.zpRvJXUYNKwJrdnPn4XAVQHaHU?rs=1&pid=ImgDetMain",
+  "tdescription": "High-quality marble tile, perfect for kitchen and bathroom flooring.",
+  "tquantityperbox": 10,
+  "tpriceperbox": 150,
+  "tsize": "12x12 inches",
+  "tcatagory": "Flooring"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ec9"
+  },
+  "tname": "Porcelain Tile",
+  "timage": "https://th.bing.com/th/id/OIP.TKy8q6otu_u2cGzD0JkfEAHaHa?rs=1&pid=ImgDetMain",
+  "tdescription": "Premium porcelain tile, water-resistant and suitable for both indoor and outdoor use.",
+  "tquantityperbox": 15,
+  "tpriceperbox": 120,
+  "tsize": "10x10 inches",
+  "tcatagory": "Indoor & Outdoor"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50eca"
+  },
+  "tname": "Slate Tile",
+  "timage": "https://imgs.search.brave.com/L3KkmppAhHMSWs0vMlRtK7AoCjvFoYwLyT9CjC5y6NM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Fsc2lmeS5j/b20vaW1hZ2UvdXBs/b2FkL3MtLTJWVUtS/QzhZLS0vY19maXQs/d18xNDAwL3JvNWY5/N2JvcWNmeHBiYnN6/em1rLmpwZw",
+  "tdescription": "Natural slate tile with a rustic look, perfect for patios.",
+  "tquantityperbox": 18,
+  "tpriceperbox": 140,
+  "tsize": "12x12 inches",
+  "tcatagory": "Indoor & Outdoor"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ecb"
+  },
+  "tname": "Mosaic Tile",
+  "timage": "https://th.bing.com/th/id/OIP.w4LsTacs3UdVGx9hTkMVHQHaD8?rs=1&pid=ImgDetMain",
+  "tdescription": "Colorful mosaic tile for artistic designs.",
+  "tquantityperbox": 30,
+  "tpriceperbox": 90,
+  "tsize": "4x4 inches",
+  "tcatagory": "Decorative"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ecc"
+  },
+  "tname": "Travertine Tile",
+  "timage": "https://imgs.search.brave.com/f22wwTkdcGX4lJCCVbs9uVNWO0CfrRX1Ium4saQczH0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTU3/NzMyMjA4L3Bob3Rv/L3RpbGUtZmxvb3Jp/bmcuanBnP3M9NjEy/eDYxMiZ3PTAmaz0y/MCZjPXM2WmVMNm42/TG54djNqQXhYbWN5/eTR2eWJjTUJxVWEz/VGliRTBvdGk3Q2M9",
+  "tdescription": "Elegant travertine tile, ideal for bathrooms.",
+  "tquantityperbox": 14,
+  "tpriceperbox": 160,
+  "tsize": "12x12 inches",
+  "tcatagory": "Wall"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ecd"
+  },
+  "tname": "Terracotta Tile",
+  "timage": "https://th.bing.com/th/id/OIP.d9B_sCOp_wdsz5-ixr_FdAHaHa?rs=1&pid=ImgDetMain",
+  "tdescription": "Classic terracotta tile for a warm, earthy look.",
+  "tquantityperbox": 20,
+  "tpriceperbox": 100,
+  "tsize": "12x12 inches",
+  "tcatagory": "Indoor & Outdoor"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ece"
+  },
+  "tname": "Glass Tile",
+  "timage": "https://imgs.search.brave.com/jiWktyF4hAWcIPuQg06SV2Y2o7SwfDwNiAYyhNunTsg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTEy/NTY1NjU4NC9waG90/by9tb2Rlcm4tYmF0/aHJvb20taW50ZXJp/b3IuanBnP3M9NjEy/eDYxMiZ3PTAmaz0y/MCZjPXExbHlRVE9j/SmwwZWxYTDBrWjFN/RmJMZ1NaeU54MmFl/YXNoMFZzYWFMNlk9",
+  "tdescription": "Modern glass tile for backsplashes and accents.",
+  "tquantityperbox": 25,
+  "tpriceperbox": 110,
+  "tsize": "6x6 inches",
+  "tcatagory": "Decorative"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ecf"
+  },
+  "tname": "Concrete Tile",
+  "timage": "https://concepttiles.co.uk/_/uploads/images/product/_xlarge/24-micro_cement_grey_setting-2.jpeg",
+  "tdescription": "Sturdy concrete tile for industrial designs.",
+  "tquantityperbox": 16,
+  "tpriceperbox": 130,
+  "tsize": "12x12 inches",
+  "tcatagory": "Flooring"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ed0"
+  },
+  "tname": "Pebble Tile",
+  "timage": "https://www.tilebar.com/media/catalog/product/cache/2270f03c9e16417ec0e6c7cc04a76711/s/s/ss2-pebsmtrslcrnd.jpg",
+  "tdescription": "Natural pebble tile for unique, textured surfaces.",
+  "tquantityperbox": 20,
+  "tpriceperbox": 105,
+  "tsize": "12x12 inches",
+  "tcatagory": "Outdoor"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ed1"
+  },
+  "tname": "Metal Tile",
+  "timage": "https://th.bing.com/th/id/OIP.FMALbTako7AID_oycRuzkwAAAA?rs=1&pid=ImgDetMain",
+  "tdescription": "Sleek metal tile for a contemporary look.",
+  "tquantityperbox": 15,
+  "tpriceperbox": 125,
+  "tsize": "12x12 inches",
+  "tcatagory": "Wall"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ed2"
+  },
+  "tname": "Wood-Look Tile",
+  "timage": "https://th.bing.com/th/id/OIP.ioyj7dAb2ZPn7d4LcUW_sgHaHa?rs=1&pid=ImgDetMain",
+  "tdescription": "Tile that mimics the appearance of wood.",
+  "tquantityperbox": 10,
+  "tpriceperbox": 140,
+  "tsize": "6x24 inches",
+  "tcatagory": "Flooring"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ed3"
+  },
+  "tname": "Cement Tile",
+  "timage": "https://th.bing.com/th/id/OIP.h7zmCFkDUvITARuRb17yYAHaJ4?rs=1&pid=ImgDetMain",
+  "tdescription": "Vibrant, patterned cement tiles for statement floors.",
+  "tquantityperbox": 12,
+  "tpriceperbox": 115,
+  "tsize": "10x10 inches",
+  "tcatagory": "Flooring"
+},
+{
+  "_id": {
+    "$oid": "671098c751409b6605a50ed4"
+  },
+  "tname": "Quarry Tile",
+  "timage": "https://www.pavits.com/wp-content/uploads/2018/05/Pavit-Plain-Sitout_100x100-5-9-600x600.jpg",
+  "tdescription": "Durable, unglazed quarry tile for high-traffic areas.",
+  "tquantityperbox": 20,
+  "tpriceperbox": 95,
+  "tsize": "8x8 inches",
+  "tcatagory": "Indoor & Outdoor"
+}]
